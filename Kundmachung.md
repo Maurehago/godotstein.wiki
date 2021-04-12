@@ -1,0 +1,1 @@
+![](https://github.com/Maurehago/godotstein/blob/main/wiki/Kundmachung_transparent.png)
