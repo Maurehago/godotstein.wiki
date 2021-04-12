@@ -1,4 +1,4 @@
-# Herzlich Willkommen in Burg Godotstein
+# Herzlich Willkommen auf Burg Godotstein
 
 Hier versuchen wir Euch alle Informationen zusammenzutragen, die Ihr für die Mitarbeit an diesem Projekt benötigt.
 
