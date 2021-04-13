@@ -10,7 +10,7 @@ Hier der nötige Workflow:
 * Diesen Link aufrufen: [https://github.com/Maurehago/godotstein](https://github.com/Maurehago/godotstein)
 * Links oben den Button Fork drücken. 
 
-wiki/fork.png
+![](wiki/fork.png)
 
 Das Projekt wird nun auf dein Konto übertragen und dort angezeigt
 Über den grünen Button Code öffnet sich der folgende Dialog:
