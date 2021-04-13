@@ -7,7 +7,8 @@ Hier der nötige Workflow:
 
 ## Kopie von Burg Godotstein erstellen
     • Bei GitHub anmelden
-    • Diesen Link aufrufen: https://github.com/Maurehago/godotstein
+    • Diesen Link aufrufen: 
+https://github.com/Maurehago/godotstein
     • Links oben den Button Fork drücken. 
 
 
