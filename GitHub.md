@@ -73,6 +73,9 @@ Alles weitere muss der Administrator veranlassen.
 Wenn Du deine Lokalen Daten aktualisieren möchtest, musst du die folgenden Zeilen eingeben:
 
 **git remote add maure https://github.com/Maurehago/godotstein.git**
+
 **git fetch maure**
+
 **git merge maure/main**
+
 **git push origin main**
