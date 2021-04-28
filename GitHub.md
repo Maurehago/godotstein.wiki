@@ -14,7 +14,9 @@ Hier der nötige Workflow:
 
 Das Projekt wird nun auf dein Konto übertragen und dort angezeigt
 Über den grünen Button Code öffnet sich der folgende Dialog:
+
 ![](https://github.com/Maurehago/godotstein/blob/main/wiki/clone.png)
+
 Dort findest du den Button mit dem Klemmbrett, diesen drückst du einmal damit der Link im Zwischenablage ist.
 
 Danach wechselst du auf deinem Rechner, in das Verzeichnis in dem du dieses Projekt speichern möchtest.
