@@ -1,0 +1,1 @@
+![](https://github.com/Maurehago/godotstein/blob/main/wiki/Godotstein_obergeschoss.jpg)
