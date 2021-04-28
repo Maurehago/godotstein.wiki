@@ -9,3 +9,4 @@
 * [Obergeschoss](https://github.com/Maurehago/godotstein/wiki/Obergeschoss)
 
 ## Wie kann ich mitmachen?
+* [GitHub](https://github.com/Maurehago/godotstein/wiki/GitHub)
